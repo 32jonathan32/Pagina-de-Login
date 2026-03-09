@@ -1,0 +1,108 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: white;
+}
+
+/* HEADER */
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGphanlmY211OGFpYXl5d3V4Nm5xcGxndzU5ZDUxd2oyNzJpdTE3dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1ULCgkWc2IiXJyxp5o/giphy.gif');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 4rem;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 20px 0;
+    font-size: 1.2rem;
+    color: #ccc;
+}
+
+.btn {
+    background: #e50914;
+    padding: 15px 30px;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff1e2d;
+}
+
+/* SOBRE */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: 20px auto;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+/* MÚSICAS */
+.musicas {
+    background: #181818;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.card {
+    background: #222;
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* CONTATO */
+.contato a {
+    display: inline-block;
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    color: #777;
+}
